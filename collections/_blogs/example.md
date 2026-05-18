@@ -6,6 +6,7 @@ target: https://www.grds.io/
 author: gradiuscypher
 contributor: gradiuscypher
 last_updated: 2019-11-26
+render: true
 ---
 
 This is my personal blog.
